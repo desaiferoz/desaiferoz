@@ -59,27 +59,22 @@ Contributed to 24 IP commercialization projects involving patent portfolio evalu
 📘[Explore My IP Tools and Digital Innovation](ip-tools-and-digital-innovation.md)
 
 **Python-based tools developed:**
-- Patent Strength Scoring Tool
-- Patent Analytics Frameworks Tool
+
+- **Patent Strength Scoring Tool:** Supports structured patent strength evaluation and generates data for further analysis.
+- **Patent Analytics Framework Tool:** Uses output from the Patent Strength Scoring Tool to generate 24 types of analytical graphs.
 
 **Collaborative contributions at SciTech Patent Art:**
-- CPC Finder and Definition Provider
-- Patent Study Tool: Participated in testing and provided functional feedback.
-- Patent-to-Product Mapping Tool: Contributed as a member of the development team.
 
-These initiatives reflect my experience in digital IP innovation, patent analytics, functional testing, and collaborative development.
+- **CPC Finder and Definition Provider:** Collaborative tool contribution.
+- **Patent Study Tool:** Participated in testing and provided functional feedback.
+- **Patent-to-Product Mapping Tool:** Contributed as a member of the development team.
 
-Employer-owned source code and confidential technical information are not disclosed.
+These initiatives demonstrate experience in Python-based
+IP analytics, patent portfolio assessment, data visualization,
+functional testing, and collaborative digital innovation.
 
-Developed Python-based tools for:
-
-- Patent Strength Scoring
-- CPC Classification Identification and Definition Retrieval
-- Patent Screening
-- Patent Analysis
-- Patent-to-Product Mapping
-
-These tools have supported IP research and analytical workflows within professional environments.
+Employer-owned source code, proprietary methodologies,
+and confidential technical information are not disclosed.
 
 ### Strategic IP Advisory
 
