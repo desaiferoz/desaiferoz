@@ -25,6 +25,8 @@ My work focuses on transforming complex patent information into actionable insig
 
 1. [Strategic Patent Portfolio Development and Technology White-Space Analysis](case-studies/01-strategic-patent-portfolio.md)
 
+2. [IP Commercialization and Licensing Opportunity Assessment](case-studies/02-ip-commercialization-licensing.md)
+
 ## Professional Expertise
 
 - IP Management and Business Strategy
