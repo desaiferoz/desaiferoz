@@ -47,7 +47,10 @@ My work focuses on transforming complex patent information into actionable insig
 
 📘[Explore My IP Commercialization Framework](ip-commercialization-framework.md)
 
-📘[Research and Knowledge Contributions](research-publications-knowledge-contributions.md)
+📘[Explore My Research and Knowledge Contributions](research-publications-knowledge-contributions.md)
+
+📘[Explore My Professional Competencies](professional-competency-portfolio.md)
+
 
 Contributed to 24 IP commercialization projects involving patent portfolio evaluation and identification of patents with potential licensing opportunities.
 
