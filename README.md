@@ -4,7 +4,9 @@
 
 **Patent Search Lead | Clarivate**
 
-[LinkedIn](https://in.linkedin.com/in/feroz-desai-12bb6928)
+🌐 https://desaiferoz.github.io/
+
+🔗 [LinkedIn](https://in.linkedin.com/in/feroz-desai-12bb6928)
 
 ---
 
