@@ -42,7 +42,10 @@ My work focuses on transforming complex patent information into actionable insig
 
 ## Selected Professional Achievements
 
-### IP Commercialization
+
+### IP Commercialization and Business Strategy Framework
+
+[Explore My IP Commercialization Framework](ip-commercialization-framework.md)
 
 Contributed to 24 IP commercialization projects involving patent portfolio evaluation and identification of patents with potential licensing opportunities.
 
