@@ -86,6 +86,7 @@ Contributed to IP-related engagements involving academic institutions, governmen
 
 ## Education
 
+🎓[Explore My Education and Academic Achievements](./education-and-academic-achievements.md)
 | Qualification | University | Period |
 |---|---|---|
 | B.Tech, Electronics and Instrumentation | JNTU Hyderabad | 2007–2011 |
