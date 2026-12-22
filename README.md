@@ -72,6 +72,7 @@ Provided patent intelligence and strategic IP advisory support to multinational 
 - Provided external client training on patent-search methodologies and litigation-related technical presentations.
 
 ### Institutional Engagement
+[Explore My International Client and Institutional Engagement](./international-client-institutional-engagement.md)
 
 Contributed to IP-related engagements involving academic institutions, government organizations, and international stakeholders.
 
