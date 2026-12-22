@@ -48,6 +48,8 @@ Contributed to 24 IP commercialization projects involving patent portfolio evalu
 
 ### IP Tools and Digital Innovation
 
+[Explore My IP Tools and Digital Innovation](ip-tools-and-digital-innovation.md)
+
 Developed Python-based tools for:
 
 - Patent Strength Scoring
