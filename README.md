@@ -21,6 +21,10 @@ My work focuses on transforming complex patent information into actionable insig
 
 📖 [Read My Complete Professional Career Story](career-story.md)
 
+### Selected IP Strategy Case Studies
+
+1. [Strategic Patent Portfolio Development and Technology White-Space Analysis](case-studies/01-strategic-patent-portfolio.md)
+
 ## Professional Expertise
 
 - IP Management and Business Strategy
