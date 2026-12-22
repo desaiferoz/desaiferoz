@@ -64,8 +64,8 @@ These tools have supported IP research and analytical workflows within professio
 
 Provided patent intelligence and strategic IP advisory support to multinational clients, including patent portfolio assessments, competitor analysis, white-space identification, and patent filing recommendations.
 
-### Leadership and Capacity Building
-
+### Leadership, Training and Capacity Building
+📘 [Explore My Leadership and Training Experience](./leadership-training-capacity-building.md)
 - Led a team of seven patent professionals.
 - Managed IP-related engagements involving 11 corporate clients.
 - Delivered training on ChatGPT applications in patent workflows.
