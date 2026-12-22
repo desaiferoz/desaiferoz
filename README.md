@@ -1,16 +1,92 @@
-## Hi there 👋
+# Feroz Desai
 
-<!--
-**desaiferoz/desaiferoz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### IP Strategy | IP Commercialization | Patent Intelligence | Digital Innovation
 
-Here are some ideas to get you started:
+**Patent Search Lead | Clarivate**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://in.linkedin.com/in/feroz-desai-12bb6928)
+
+---
+
+## About Me
+
+I am an intellectual property professional with nearly ten years of experience in patent intelligence, strategic IP advisory, patent portfolio assessment, and technology commercialization analysis.
+
+My professional background combines engineering, law, intellectual property management, and digital innovation.
+
+I have worked with multinational corporations, academic institutions, and public-sector organizations on patent intelligence, competitive technology analysis, IP strategy, and related advisory engagements.
+
+My work focuses on transforming complex patent information into actionable insights that support innovation, business strategy, and intellectual property commercialization.
+
+## Professional Expertise
+
+- IP Management and Business Strategy
+- IP Commercialization and Licensing Opportunity Assessment
+- Patent Portfolio Analysis and Patent Strength Evaluation
+- Patent Landscape Analysis and Competitive Intelligence
+- Technology White-Space Analysis and Strategic Filing Recommendations
+- Patent-to-Product Mapping and Litigation Support
+- Python-Based IP Analytics and Automation
+- AI Applications in Patent Research
+- Professional Training and Capacity Building
+- Technical Project Leadership and Quality Management
+
+## Selected Professional Achievements
+
+### IP Commercialization
+
+Contributed to 24 IP commercialization projects involving patent portfolio evaluation and identification of patents with potential licensing opportunities.
+
+### IP Tools and Digital Innovation
+
+Developed Python-based tools for:
+
+- Patent Strength Scoring
+- CPC Classification Identification and Definition Retrieval
+- Patent Screening
+- Patent Analysis
+- Patent-to-Product Mapping
+
+These tools have supported IP research and analytical workflows within professional environments.
+
+### Strategic IP Advisory
+
+Provided patent intelligence and strategic IP advisory support to multinational clients, including patent portfolio assessments, competitor analysis, white-space identification, and patent filing recommendations.
+
+### Leadership and Capacity Building
+
+- Led a team of seven patent professionals.
+- Managed IP-related engagements involving 11 corporate clients.
+- Delivered training on ChatGPT applications in patent workflows.
+- Provided external client training on patent-search methodologies and litigation-related technical presentations.
+
+### Institutional Engagement
+
+Contributed to IP-related engagements involving academic institutions, government organizations, and international stakeholders.
+
+## Education
+
+| Qualification | University | Period |
+|---|---|---|
+| B.Tech, Electronics and Instrumentation | JNTU Hyderabad | 2007–2011 |
+| M.Tech, Control Systems | JNTU Hyderabad | 2014–2016 |
+| PG Diploma in Intellectual Property Rights | Osmania University | 2018–2019 |
+| LL.B. | Osmania University | 2021–2024 |
+
+## Professional Interests
+
+- IP Strategy for Businesses and SMEs
+- Technology Commercialization
+- Patent Licensing Opportunities
+- IP Valuation and Portfolio Management
+- Digital IP Management Tools
+- AI-Enabled Patent Intelligence
+- Innovation Ecosystems and Technology Transfer
+
+## Connect
+
+[LinkedIn Profile](https://in.linkedin.com/in/feroz-desai-12bb6928)
+
+---
+
+*This portfolio presents professional experience and non-confidential examples of IP strategy, commercialization, and digital innovation work.*
