@@ -86,6 +86,7 @@ responsibility for completed licensing transactions.
 ### Core Competencies
 
 - Python-based IP analytics
+- Patent Analytics Framework Tool
 - Patent assessment automation
 - CPC classification research
 - Digital workflow development
@@ -100,6 +101,13 @@ My contributions include:
 
 Developed a Python-based tool supporting
 structured patent strength assessment.
+
+**Patent Analytics Framework Tool** 
+
+Uses output from the Patent Strength 
+Scoring Tool to generate 24 types of 
+analytical graphs.
+
 
 **CPC Finder and Definition Provider**
 
