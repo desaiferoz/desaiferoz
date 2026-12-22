@@ -52,9 +52,8 @@ patent portfolio analysis and technology intelligence.
 - Identification of portfolio patterns
 - Preparation of patent analytics reports
 
----
 
-### Integrated Patent Assessment and Analytics Workflow
+#### Integrated Patent Assessment and Analytics Workflow
 
 The two tools operate as a connected workflow:
 
@@ -69,14 +68,16 @@ Together, these tools support the transition
 from structured patent assessment to
 visual patent intelligence.
 
-#### 3. Patent Study Tool
+---
+
+### 3. Patent Study Tool
 Participated in testing and provided functional
 feedback on the Patent Study Tool at SciTech Patent Art.
 
 The tool supports patent screening and analysis
 workflows.
 
-#### 4. Patent-to-Product Mapping Tool
+### 4. Patent-to-Product Mapping Tool
 Contributed as a member of the development team
 at SciTech Patent Art to a proprietary tool supporting
 patent claim analysis and product mapping.
