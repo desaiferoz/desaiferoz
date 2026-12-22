@@ -104,10 +104,9 @@ structured patent strength assessment.
 
 **Patent Analytics Framework Tool** 
 
-Uses output from the Patent Strength 
-Scoring Tool to generate 24 types of 
-analytical graphs.
-
+Developed a Python-based tool uses output
+from the Patent Strength Scoring Tool
+to generate 24 types of analytical graphs.
 
 **CPC Finder and Definition Provider**
 
