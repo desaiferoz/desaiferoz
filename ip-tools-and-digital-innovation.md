@@ -77,6 +77,8 @@ feedback on the Patent Study Tool at SciTech Patent Art.
 The tool supports patent screening and analysis
 workflows.
 
+---
+
 ### 4. Patent-to-Product Mapping Tool
 Contributed as a member of the development team
 at SciTech Patent Art to a proprietary tool supporting
