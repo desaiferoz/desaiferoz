@@ -45,13 +45,13 @@ My work focuses on transforming complex patent information into actionable insig
 
 ### IP Commercialization and Business Strategy Framework
 
-[Explore My IP Commercialization Framework](ip-commercialization-framework.md)
+📘[Explore My IP Commercialization Framework](ip-commercialization-framework.md)
 
 Contributed to 24 IP commercialization projects involving patent portfolio evaluation and identification of patents with potential licensing opportunities.
 
 ### IP Tools and Digital Innovation
 
-[Explore My IP Tools and Digital Innovation](ip-tools-and-digital-innovation.md)
+📘[Explore My IP Tools and Digital Innovation](ip-tools-and-digital-innovation.md)
 
 Developed Python-based tools for:
 
@@ -75,7 +75,7 @@ Provided patent intelligence and strategic IP advisory support to multinational 
 - Provided external client training on patent-search methodologies and litigation-related technical presentations.
 
 ### Institutional Engagement
-[Explore My International Client and Institutional Engagement](./international-client-institutional-engagement.md)
+📘[Explore My International Client and Institutional Engagement](./international-client-institutional-engagement.md)
 
 Contributed to IP-related engagements involving academic institutions, government organizations, and international stakeholders.
 
