@@ -17,6 +17,9 @@ My professional background combines engineering, law, intellectual property mana
 I have worked with multinational corporations, academic institutions, and public-sector organizations on patent intelligence, competitive technology analysis, IP strategy, and related advisory engagements.
 
 My work focuses on transforming complex patent information into actionable insights that support innovation, business strategy, and intellectual property commercialization.
+### Explore My Professional Journey
+
+career-story.md
 
 ## Professional Expertise
 
