@@ -2,7 +2,7 @@
 
 **Professional Case Study | IP Strategy and Business Advisory**
 
-../README.md
+[← Back to Professional Profile](../README.md)
 
 ---
 
