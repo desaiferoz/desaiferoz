@@ -19,7 +19,7 @@ I have worked with multinational corporations, academic institutions, and public
 My work focuses on transforming complex patent information into actionable insights that support innovation, business strategy, and intellectual property commercialization.
 ### Explore My Professional Journey
 
-career-story.md
+📖 [Read My Complete Professional Career Story](career-story.md)
 
 ## Professional Expertise
 
